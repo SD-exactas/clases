@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistemas Digitales: clases</title>
+<style>
+  :root { --verde: #1a7f52; --barra: #23373b; --fondo: #fafafa; --texto: #23373b; --suave: #5c6b6e; --linea: #dfe5e3; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fondo); color: var(--texto); font: 1.05rem/1.5 "Fira Sans", system-ui, sans-serif; }
+  header { background: var(--barra); color: #fff; padding: 2.5rem 1.25rem; }
+  header > div, main { max-width: 44rem; margin: 0 auto; }
+  h1 { margin: 0; font-size: 1.9rem; font-weight: 500; line-height: 1.2; }
+  header p { margin: .4rem 0 0; color: #c9d4d2; }
+  main { padding: 1.5rem 1.25rem 3rem; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { display: flex; align-items: center; gap: 1.1rem; padding: 1rem 0; border-bottom: 1px solid var(--linea); }
+  li > div { flex: 1; min-width: 0; }
+  .n { min-width: 2.2rem; color: var(--verde); font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+  .t { display: block; color: inherit; font-size: 1.15rem; font-weight: 500; text-decoration: none; }
+  .t:hover { color: var(--verde); text-decoration: underline; }
+  .s { color: var(--suave); font-size: .95rem; }
+  .pdf { color: var(--verde); padding: .5rem .8rem; border: 1px solid currentColor; border-radius: .3rem; text-decoration: none; font-size: .9rem; }
+  .pdf:hover { background: var(--verde); color: #fff; }
+  a:focus-visible { outline: 3px solid var(--verde); outline-offset: 3px; }
+  .ayuda { margin-top: 2rem; color: var(--suave); font-size: .95rem; }
+  kbd { font: .85em "Fira Code", monospace; border: 1px solid var(--linea); border-radius: .2rem; padding: .1rem .35rem; background: #fff; }
+</style>
+</head>
+<body>
+<header><div>
+  <h1>Sistemas Digitales</h1>
+  <p>Departamento de Computación, FCEN - UBA</p>
+</div></header>
+<main>
+<ul>
+<li><span class="n">01</span><div><a class="t" href="01-sistemas-digitales/">Lógica Digital</a><span class="s">La abstracción de la información</span></div><a class="pdf" href="pdf/01-sistemas-digitales.pdf" aria-label="PDF de Lógica Digital">PDF</a></li>
+<li><span class="n">02</span><div><a class="t" href="02-combinacionales/">Lógica Combinacional</a><span class="s">Circuitos que calculan y deciden</span></div><a class="pdf" href="pdf/02-combinacionales.pdf" aria-label="PDF de Lógica Combinacional">PDF</a></li>
+<li><span class="n">03a</span><div><a class="t" href="03-a-secuenciales/">Lógica Secuencial</a><span class="s">Circuitos con memoria</span></div><a class="pdf" href="pdf/03-a-secuenciales.pdf" aria-label="PDF de Lógica Secuencial">PDF</a></li>
+</ul>
+<p class="ayuda">En la presentación: <kbd>→</kbd> y <kbd>←</kbd> para avanzar y volver, <kbd>m</kbd> para el menú, <kbd>f</kbd> para pantalla completa.</p>
+</main>
+</body>
+</html>
